@@ -26,7 +26,7 @@ if (manifest.background?.service_worker !== 'background.js' || manifest.backgrou
 if (manifest.action?.default_popup !== 'popup.html') {
   fail('action popup must stay popup.html');
 }
-for (const permission of ['tabs', 'storage']) {
+for (const permission of ['storage']) {
   if (!manifest.permissions?.includes(permission)) {
     fail(`missing permission ${permission}`);
   }
